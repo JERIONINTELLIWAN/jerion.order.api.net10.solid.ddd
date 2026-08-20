@@ -16,7 +16,7 @@
 ## Visão geral
 
 O **Jerion.Order** é um sistema gerenciador de pedidos desenvolvido com arquitetura limpa e princípios de DDD, SOLID e boas práticas de testes. O projeto demonstra uma API RESTful em **ASP.NET Core 10** com integração de SQL Server, Redis e observabilidade.
-Lembrando que é possível usar em .Net core 9 também caso seja o caso
+Lembrando que é possível usar em .Net core 9 também caso seja necessário.
 
 ## Recursos principais
 
