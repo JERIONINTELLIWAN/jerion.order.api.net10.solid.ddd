@@ -1,5 +1,5 @@
 # Sistema Gerenciador de Pedidos (JERION ORDER)
-[![Build](https://github.com/JERIONINTELLIWAN/Jerion.Order.NET-Core-API-DDD-SOLID/actions/workflows/dotnet.yml/badge.svg)](https://github.com/JERIONINTELLIWAN/Jerion.Order.NET-Core-API-DDD-SOLID/actions/workflows/dotnet.yml)
+[![Build](https://github.com/JERIONINTELLIWAN/jerion.order.api.net10.solid.ddd/actions/workflows/dotnet.yml/badge.svg)](https://github.com/JERIONINTELLIWAN/jerion.order.api.net10.solid.ddd/actions/workflows/dotnet.yml)
 [![SonarCloud](https://github.com/JERIONINTELLIWAN/Jerion.Order.NET-Core-API-DDD-SOLID/actions/workflows/sonar-cloud.yml/badge.svg)](https://github.com/JERIONINTELLIWAN/Jerion.Order.NET-Core-API-DDD-SOLID/actions/workflows/sonar-cloud.yml)
 [![CodeQL](https://github.com/JERIONINTELLIWAN/Jerion.Order.NET-Core-API-DDD-SOLID/actions/workflows/codeql-analysis.yml/badge.svg)](https://github.com/JERIONINTELLIWAN/Jerion.Order.NET-Core-API-DDD-SOLID/actions/workflows/codeql-analysis.yml)
 [![DevSkim](https://github.com/JERIONINTELLIWAN/Jerion.Order.NET-Core-API-DDD-SOLID/actions/workflows/devskim-analysis.yml/badge.svg)](https://github.com/JERIONINTELLIWAN/Jerion.Order.NET-Core-API-DDD-SOLID/actions/workflows/devskim-analysis.yml)
