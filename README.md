@@ -1,6 +1,4 @@
 # Sistema Gerenciador de Pedidos (JERION ORDER)
-[![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=JERIONINTELLIWAN_jerion.order.api.net10.solid.ddd&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=JERIONINTELLIWAN_jerion.order.api.net10.solid.ddd)
-
 [![Build](https://github.com/JERIONINTELLIWAN/Jerion.Order.NET-Core-API-DDD-SOLID/actions/workflows/dotnet.yml/badge.svg)](https://github.com/JERIONINTELLIWAN/Jerion.Order.NET-Core-API-DDD-SOLID/actions/workflows/dotnet.yml)
 [![SonarCloud](https://github.com/JERIONINTELLIWAN/Jerion.Order.NET-Core-API-DDD-SOLID/actions/workflows/sonar-cloud.yml/badge.svg)](https://github.com/JERIONINTELLIWAN/Jerion.Order.NET-Core-API-DDD-SOLID/actions/workflows/sonar-cloud.yml)
 [![CodeQL](https://github.com/JERIONINTELLIWAN/Jerion.Order.NET-Core-API-DDD-SOLID/actions/workflows/codeql-analysis.yml/badge.svg)](https://github.com/JERIONINTELLIWAN/Jerion.Order.NET-Core-API-DDD-SOLID/actions/workflows/codeql-analysis.yml)
