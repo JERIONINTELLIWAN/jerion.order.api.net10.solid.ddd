@@ -1,17 +1,17 @@
 # Sistema Gerenciador de Pedidos (JERION ORDER)
 [![Build](https://github.com/JERIONINTELLIWAN/jerion.order.api.net10.solid.ddd/actions/workflows/dotnet.yml/badge.svg)](https://github.com/JERIONINTELLIWAN/jerion.order.api.net10.solid.ddd/actions/workflows/dotnet.yml)
-[![SonarCloud](https://github.com/JERIONINTELLIWAN/Jerion.Order.NET-Core-API-DDD-SOLID/actions/workflows/sonar-cloud.yml/badge.svg)](https://github.com/JERIONINTELLIWAN/Jerion.Order.NET-Core-API-DDD-SOLID/actions/workflows/sonar-cloud.yml)
-[![CodeQL](https://github.com/JERIONINTELLIWAN/Jerion.Order.NET-Core-API-DDD-SOLID/actions/workflows/codeql-analysis.yml/badge.svg)](https://github.com/JERIONINTELLIWAN/Jerion.Order.NET-Core-API-DDD-SOLID/actions/workflows/codeql-analysis.yml)
-[![DevSkim](https://github.com/JERIONINTELLIWAN/Jerion.Order.NET-Core-API-DDD-SOLID/actions/workflows/devskim-analysis.yml/badge.svg)](https://github.com/JERIONINTELLIWAN/Jerion.Order.NET-Core-API-DDD-SOLID/actions/workflows/devskim-analysis.yml)
-[![License](https://img.shields.io/github/license/JERIONINTELLIWAN/Jerion.Order.NET-Core-API-DDD-SOLID.svg)](LICENSE)
+[![SonarCloud](https://github.com/JERIONINTELLIWAN/jerion.order.api.net10.solid.ddd/actions/workflows/sonar-cloud.yml/badge.svg)](https://github.com/JERIONINTELLIWAN/jerion.order.api.net10.solid.ddd/actions/workflows/sonar-cloud.yml)
+[![CodeQL](https://github.com/JERIONINTELLIWAN/jerion.order.api.net10.solid.ddd/actions/workflows/codeql-analysis.yml/badge.svg)](https://github.com/JERIONINTELLIWAN/jerion.order.api.net10.solid.ddd/actions/workflows/codeql-analysis.yml)
+[![DevSkim](https://github.com/JERIONINTELLIWAN/jerion.order.api.net10.solid.ddd/actions/workflows/devskim-analysis.yml/badge.svg)](https://github.com/JERIONINTELLIWAN/jerion.order.api.net10.solid.ddd/actions/workflows/devskim-analysis.yml)
+[![License](https://img.shields.io/github/license/JERIONINTELLIWAN/jerion.order.api.net10.solid.ddd.svg)](LICENSE)
 
-[![Lines of Code](https://sonarcloud.io/api/project_badges/measure?project=Jerion.Order.NET-Core-API-DDD-SOLID&metric=ncloc)](https://sonarcloud.io/summary/new_code?id=Jerion.Order.NET-Core-API-DDD-SOLID)
-[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=Jerion.Order.NET-Core-API-DDD-SOLID&metric=coverage)](https://sonarcloud.io/dashboard?id=Jerion.Order.NET-Core-API-DDD-SOLID)
-[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=Jerion.Order.NET-Core-API-DDD-SOLID&metric=sqale_rating)](https://sonarcloud.io/dashboard?id=Jerion.Order.NET-Core-API-DDD-SOLID)
-[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=Jerion.Order.NET-Core-API-DDD-SOLID&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=Jerion.Order.NET-Core-API-DDD-SOLID)
-[![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=Jerion.Order.NET-Core-API-DDD-SOLID&metric=vulnerabilities)](https://sonarcloud.io/dashboard?id=Jerion.Order.NET-Core-API-DDD-SOLID)
-[![Bugs](https://sonarcloud.io/api/project_badges/measure?project=Jerion.Order.NET-Core-API-DDD-SOLID&metric=bugs)](https://sonarcloud.io/dashboard?id=Jerion.Order.NET-Core-API-DDD-SOLID)
-[![Code Smells](https://sonarcloud.io/api/project_badges/measure?project=Jerion.Order.NET-Core-API-DDD-SOLID&metric=code_smells)](https://sonarcloud.io/dashboard?id=Jerion.Order.NET-Core-API-DDD-SOLID)
+[![Lines of Code](https://sonarcloud.io/api/project_badges/measure?project=jerion.order.api.net10.solid.ddd&metric=ncloc)](https://sonarcloud.io/summary/new_code?id=jerion.order.api.net10.solid.ddd)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=jerion.order.api.net10.solid.ddd&metric=coverage)](https://sonarcloud.io/dashboard?id=jerion.order.api.net10.solid.ddd)
+[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=jerion.order.api.net10.solid.ddd&metric=sqale_rating)](https://sonarcloud.io/dashboard?id=jerion.order.api.net10.solid.ddd)
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=jerion.order.api.net10.solid.ddd&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=jerion.order.api.net10.solid.ddd)
+[![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=jerion.order.api.net10.solid.ddd&metric=vulnerabilities)](https://sonarcloud.io/dashboard?id=jerion.order.api.net10.solid.ddd)
+[![Bugs](https://sonarcloud.io/api/project_badges/measure?project=jerion.order.api.net10.solid.ddd&metric=bugs)](https://sonarcloud.io/dashboard?id=jerion.order.api.net10.solid.ddd)
+[![Code Smells](https://sonarcloud.io/api/project_badges/measure?project=jerion.order.api.net10.solid.ddd&metric=code_smells)](https://sonarcloud.io/dashboard?id=jerion.order.api.net10.solid.ddd)
 
 ## Visão geral
 
