@@ -8,8 +8,7 @@ on:
     paths-ignore:
       - ".github/workflows/**"
       - "**/*.md"
-      - "**/*.yml"
-       
+      - "**/*.yml"       
 jobs:
   codeql:
     name: CodeQL Analysis
