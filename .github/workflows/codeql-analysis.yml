@@ -9,7 +9,7 @@ on:
       - ".github/workflows/**"
       - "**/*.md"
       - "**/*.yml"
-
+       
 jobs:
   codeql:
     name: CodeQL Analysis
