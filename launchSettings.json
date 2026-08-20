@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "Docker Compose": {
+      "commandName": "DockerCompose",
+      "dotnetRunMessages": true,
+      "commandVersion": "1.0",
+      "serviceActions": {
+        "jerion-api": "StartDebugging"
+      }
+    }
+  }
+}

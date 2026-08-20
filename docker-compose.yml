@@ -1,0 +1,56 @@
+networks:
+  app-network:
+    driver: bridge
+
+services:
+
+  # ASP.NET Core Web API Application
+  jerion-api:
+    image: ${DOCKER_REGISTRY-}jerion-api
+    container_name: jerion-api
+    build:
+      context: .
+      dockerfile: source/jerion.PublicApi/Dockerfile
+    restart: unless-stopped
+    links:
+      - "jerion-sql-server"
+      - "jerion-redis"
+    networks:
+      - app-network
+    depends_on:
+      - "jerion-sql-server"
+      - "jerion-redis"
+
+  # SQL Server
+  jerion-sql-server:
+    image: mcr.microsoft.com/azure-sql-edge:latest
+    cap_add: [ 'SYS_PTRACE' ]
+    hostname: mssql
+    container_name: jerion-sql-server
+    restart: always
+    ports:
+      - "1433:1433"
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=pMA63033n6tF
+    networks:
+      - app-network
+    volumes:
+      - "./data-mssql:/var/opt/mssql/data"
+
+  # Redis Cache Server
+  jerion-redis:
+    image: redis:latest
+    container_name: jerion-redis
+    command: redis-server --requirepass pMA63033n6tF
+    restart: always
+    expose:
+      - "6379"
+    ports:
+      - "6379:6379"
+    networks:
+      - app-network
+
+volumes:
+  data-mssql:
+    external: true
