@@ -8,7 +8,14 @@ on:
     paths-ignore:
       - ".github/workflows/**"
       - "**/*.md"
-      - "**/*.yml"       
+      - "**/*.yml"   
+
+# Add this permissions block
+permissions:
+  actions: read
+  contents: read
+  security-events: write
+ 
 jobs:
   codeql:
     name: CodeQL Analysis
