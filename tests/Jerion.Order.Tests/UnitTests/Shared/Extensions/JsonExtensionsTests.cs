@@ -27,7 +27,7 @@ public class JsonExtensionsTests
     public void Should_ReturnEntity_WhenDeserializeTyped()
     {
         // Arrange
-        var expectedUser = new User("John Doe", "john.doe@hotmail.com", EStatus.Active);
+        var expectedUser = new User("Antonio uai", "antonio@hotmail.com", EStatus.Active);
 
         // Act
         var act = UserJson.FromJson<User>();

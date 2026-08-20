@@ -26,7 +26,7 @@ public class CidadeMap : IEntityTypeConfiguration<Cidade>
             .IsUnique();
 
         builder.HasOne(cidade => cidade.Estado)
-            .WithMany(estado => estado.Cidades)
+            .WithMany(uf => uf.Cidades)
             .HasForeignKey(cidade => cidade.EstadoId);
     }
 }

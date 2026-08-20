@@ -8,7 +8,7 @@ internal static class Totais
     internal const int Regioes = 5;
 
     /// <summary>
-    /// Total de estados no Brasil.
+    /// Total de ufs no Brasil.
     /// </summary>
     internal const int Ufs = 27;
 

@@ -44,7 +44,7 @@ public static class JerionContextSeed
         context.ChangeTracker.QueryTrackingBehavior = QueryTrackingBehavior.NoTracking;
 
         await AddEntitiesIfNotExistsAsync<Regiao>(context, "regioes.json");
-        await AddEntitiesIfNotExistsAsync<Uf>(context, "estados.json");
+        await AddEntitiesIfNotExistsAsync<Uf>(context, "ufs.json");
         await AddEntitiesIfNotExistsAsync<Cidade>(context, "cidades.json");
         await context.SaveChangesAsync();
 

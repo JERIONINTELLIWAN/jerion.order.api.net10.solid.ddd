@@ -11,25 +11,25 @@ public class UfMap : IEntityTypeConfiguration<Uf>
     {
         builder.ConfigureBaseEntity();
 
-        builder.Property(estado => estado.RegiaoId)
+        builder.Property(uf => uf.RegiaoId)
             .IsRequired();
 
-        builder.Property(estado => estado.Nome)
+        builder.Property(uf => uf.Nome)
             .IsRequired()
             .HasMaxLength(75)
             .IsUnicode(false);
 
-        builder.Property(estado => estado.UF)
+        builder.Property(uf => uf.UF)
             .IsRequired()
             .HasMaxLength(2)
             .IsUnicode(false)
             .IsFixedLength();
 
-        builder.HasIndex(estado => estado.UF)
+        builder.HasIndex(uf => uf.UF)
             .IsUnique();
 
-        builder.HasOne(estado => estado.Regiao)
+        builder.HasOne(uf => uf.Regiao)
             .WithMany(regiao => regiao.Estados)
-            .HasForeignKey(estado => estado.RegiaoId);
+            .HasForeignKey(uf => uf.RegiaoId);
     }
 }

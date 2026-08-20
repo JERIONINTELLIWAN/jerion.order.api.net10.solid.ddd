@@ -18,9 +18,9 @@ namespace Jerion.Order.PublicApi.Controllers;
 public class UFsController(IUFService ufService) : ControllerBase
 {
     /// <summary>
-    /// Obtém uma lista com todos os estados.
+    /// Obtém uma lista com todos os ufs.
     /// </summary>
-    /// <response code="200">Retorna a lista de estados.</response>
+    /// <response code="200">Retorna a lista de ufs.</response>
     /// <response code="400">Retorna lista de erros, se a requisição for inválida.</response>
     [HttpGet]
     [Consumes(MediaTypeNames.Application.Json)]
@@ -32,12 +32,12 @@ public class UFsController(IUFService ufService) : ControllerBase
         (await ufService.ObterTodosAsync()).ToActionResult();
 
     /// <summary>
-    /// Obtém uma lista de estados pelo nome da região.
+    /// Obtém uma lista de ufs pelo nome da região.
     /// </summary>
     /// <param name="regiao">Nome da região, exemplo: Norte, Nordeste, Sudeste, Sul e Centro-Oeste.</param>
     /// <response code="200">Retorna a cidade.</response>
     /// <response code="400">Retorna lista de erros, se a requisição for inválida.</response>
-    /// <response code="404">Quando nenhum estado é encontrado pelo nome da região fornecida.</response>
+    /// <response code="404">Quando nenhuma UF é encontrada pelo nome da região fornecida.</response>
     [HttpGet("{regiao}")]
     [Consumes(MediaTypeNames.Application.Json)]
     [Produces(MediaTypeNames.Application.Json)]

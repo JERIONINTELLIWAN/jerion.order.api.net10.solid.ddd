@@ -15,8 +15,8 @@ public class UfService(IMapper mapper, IUfRepository estadoRepository) : IUFServ
 {
     public async Task<Result<IEnumerable<UfResponse>>> ObterTodosAsync()
     {
-        var estados = await estadoRepository.ObterTodosAsync();
-        return Result.Success(mapper.Map<IEnumerable<UfResponse>>(estados));
+        var ufs = await estadoRepository.ObterTodosAsync();
+        return Result.Success(mapper.Map<IEnumerable<UfResponse>>(ufs));
     }
 
     public async Task<Result<IEnumerable<UfResponse>>> ObterTodosPorRegiaoAsync(ObterTodosPorRegiaoRequest request)
@@ -25,9 +25,9 @@ public class UfService(IMapper mapper, IUfRepository estadoRepository) : IUFServ
         if (!request.IsValid)
             return Result.Invalid(request.ValidationResult.AsErrors());
 
-        var estados = await estadoRepository.ObterTodosPorRegiaoAsync(request.Regiao);
-        return !estados.Any()
-            ? Result.NotFound($"Nenhum estado encontrado pela região: {request.Regiao}")
-            : Result.Success(mapper.Map<IEnumerable<UfResponse>>(estados));
+        var ufs = await estadoRepository.ObterTodosPorRegiaoAsync(request.Regiao);
+        return !ufs.Any()
+            ? Result.NotFound($"Nenhuma UF encontrado pela região: {request.Regiao}")
+            : Result.Success(mapper.Map<IEnumerable<UfResponse>>(ufs));
     }
 }
